@@ -1,4 +1,4 @@
-# 🚀 **IntelliDoc-Stream: Industrial-Grade Intelligent Document Processing (IDP)**
+# 🚀 **Scanned-document-classifier**
 [![IDP Engine CI](https://github.com/ngahyves/Intelligent-Document-Processing-engine/actions/workflows/ci.py.yml/badge.svg)](https://github.com/ngahyves/Intelligent-Document-Processing-engine/actions/workflows/ci.py.yml)
 ![alt text](https://img.shields.io/badge/python-3.11-blue.svg)
 
@@ -8,7 +8,7 @@
 
 ![alt text](https://img.shields.io/badge/License-MIT-yellow.svg)
 
-IntelliDoc-Stream is a production-ready AI pipeline that automates the classification, extraction, and semantic analysis of unstructured banking documents. By fusing **Computer Vision, State-of-the-Art OCR, and Generative AI (RAG)**, this system transforms raw scans (Invoices, Emails, Forms, Letters, Reports) into a searchable, auditable knowledge base with sub-second latency.
+Scanned-document-classifier is a production-ready AI pipeline that automates the classification, extraction, and semantic analysis of unstructured banking documents. By fusing **Computer Vision, State-of-the-Art OCR, and Generative AI (RAG)**, this system transforms raw scans (Invoices, Emails, Forms, Letters, Reports) into a searchable, auditable knowledge base with sub-second latency.
 
 ## 📊 Key Results & Engineering Impact
 
